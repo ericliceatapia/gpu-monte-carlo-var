@@ -32,8 +32,8 @@ std::vector<double> log_returns(n_prices - 1);
 for (int i = 0; i < n_prices - 1; i++)
     log_returns[i] = std::log(prices[i + 1] / prices[i]);
 
-double mean   = /* sum / n */;
-double stddev = /* sqrt(variance) */;
+double mean   = sum / n;
+double stddev = sqrt(variance);
 
 double mu    = mean * 252;                // annualized drift
 double sigma = stddev * std::sqrt(252.0); // annualized volatility
