@@ -1,0 +1,13 @@
+Job starting on gpua011.delta.ncsa.illinois.edu at Fri Apr 10 02:36:35 CDT 2026
+
+--- Step 1: Calibration & CPU Baseline ---
+--- CPU Simulation Results ---
+Paths: 1000000 | Time: 7.32139s
+5% VaR Price: 5210.9
+
+--- Step 2: GPU Implementation (Correctness Validation) ---
+--- GPU Simulation Results ---
+Paths: 1000000
+5% VaR Price: 5212.48
+
+--- Job Complete ---
