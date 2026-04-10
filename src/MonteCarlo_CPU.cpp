@@ -37,7 +37,10 @@ void run_simulation(CalibratedParams params, int num_paths, int num_days) {
 }
 
 int main(int argc, char* argv[]) {
-    if (argc < 2) return 1;
+    if (argc < 2) {
+        std::cerr << "Usage: " << argv[0] << " <path_to_csv>" << std::endl;
+        return 1;
+    }
 
     try {
         CalibratedParams params = CSVParser::calibrateFromCSV(argv[1]);
