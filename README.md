@@ -5,7 +5,9 @@
 
 [Milestone 1: Project Proposal](/docs/PROPOSAL.md)
 
-[Milesone 2: Design and Progress Report](/docs/PROGRESS.md) 
+[Milestone 2: Design and Progress Report](/docs/PROGRESS.md) 
+
+[Milestone 3: Preliminary Benchmark](/docs/BENCHMARK.md)
 
 ## One-Sweep Experiment Pipeline
 

@@ -1,4 +1,3 @@
-
 # GPU-Accelerated Monte Carlo Value at Risk Simulation
 
 **COSC 40903 – GPU Computing | Project Proposal**
