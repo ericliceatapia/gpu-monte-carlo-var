@@ -9,6 +9,8 @@
 
 [Milestone 3: Preliminary Benchmark](/docs/BENCHMARK.md)
 
+[Project Report](/docs/gpu_final_report.pdf)
+
 ## One-Sweep Experiment Pipeline
 
 The project now supports running a full CPU/GPU Monte Carlo sweep locally in one command, including:
